@@ -14,7 +14,7 @@ prometheus-client==0.19.0
 sqlalchemy==2.0.25
 plotly==5.18.0
 openpyxl==3.1.2
-pytest==8.0.0
+pytest==9.0.3
 pytest-asyncio==0.23.5
 black==24.1.1
 isort==5.13.2
